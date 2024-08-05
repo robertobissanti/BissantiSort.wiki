@@ -11,6 +11,32 @@ BissantiSort is an innovative sorting algorithm that combines the benefits of Po
 
 For more details on the functioning and implementation, refer to the sections below.
 
+# BissantiSort
+
+BissantiSort is an innovative sorting algorithm that combines the benefits of PowerSort and TimSort to optimize the sorting of partially ordered arrays. This algorithm was developed by Roberto Bissanti.
+
+## Key Features
+
+- **Time Complexity**: O(n) in the best case, O(n log n) in the worst and average cases.
+- **Space Complexity**: O(n).
+- **Stability**: Maintains the relative order of equal elements.
+- **Adaptability**: Excellent with partially ordered data.
+
+For more details on the functioning and implementation, refer to the sections below.
+
+## Project Structure
+
+```plaintext
+BissantiSort/
+├── include/
+│   └── bissanti_sort.h
+├── src/
+│   └── bissanti_sort.c
+├── test/
+│   └── test_bissanti_sort.c
+├── README.md
+└── LICENSE
+
 ---
 
 ## Implementation
@@ -34,7 +60,6 @@ BissantiSort detects runs (ordered sequences) within the array and uses a combin
 To compile the algorithm, use the following commands:
 
 ```sh
-gcc -o bissanti_sort src/bissanti_sort.c
 gcc -o test_bissanti_sort test/test_bissanti_sort.c src/bissanti_sort.c
 ```
 
