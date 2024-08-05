@@ -1,8 +1,3 @@
-Certo! Ecco il contenuto della pagina Wiki di GitHub per BissantiSort, con le reference aggiunte. Creerò un file di testo con il contenuto che puoi scaricare e incollare direttamente nella sezione Write della pagina Wiki di GitHub.
-
-### Contenuto del File Wiki
-
-```markdown
 # BissantiSort
 
 BissantiSort is an innovative sorting algorithm that combines the benefits of PowerSort and TimSort to optimize the sorting of partially ordered arrays. This algorithm was developed by Roberto Bissanti.
@@ -191,12 +186,3 @@ BissantiSort is distributed under the GNU General Public License v3.0. For more 
 - [Merge Sort: A detailed tutorial with implementation in C/C++](https://www.geeksforgeeks.org/merge-sort/)
 
 By following these steps, you can successfully document and publicize your algorithm, ensuring that it is well-documented and tested.
-```
-
-### Download the File
-
-[Download the Wiki Content File](xxx)
-
-This file contains the complete content for the GitHub Wiki page. You can download it, open it, and copy-paste the content directly into the Write section of your GitHub Wiki.
-
-Let me know if you need any further adjustments or additional information!
